@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/ShashankNingannavar/Leetcode/tree/master/0009-palindrome-number) |
 | [0204-count-primes](https://github.com/ShashankNingannavar/Leetcode/tree/master/0204-count-primes) |
 | [0507-perfect-number](https://github.com/ShashankNingannavar/Leetcode/tree/master/0507-perfect-number) |
+| [0509-fibonacci-number](https://github.com/ShashankNingannavar/Leetcode/tree/master/0509-fibonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/ShashankNingannavar/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/ShashankNingannavar/Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 ## Array
@@ -50,4 +51,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/ShashankNingannavar/Leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/ShashankNingannavar/Leetcode/tree/master/0344-reverse-string) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/ShashankNingannavar/Leetcode/tree/master/0509-fibonacci-number) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/ShashankNingannavar/Leetcode/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/ShashankNingannavar/Leetcode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
