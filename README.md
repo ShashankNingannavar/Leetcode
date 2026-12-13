@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/ShashankNingannavar/Leetcode/tree/master/0009-palindrome-number) |
 | [0204-count-primes](https://github.com/ShashankNingannavar/Leetcode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/ShashankNingannavar/Leetcode/tree/master/0231-power-of-two) |
+| [0326-power-of-three](https://github.com/ShashankNingannavar/Leetcode/tree/master/0326-power-of-three) |
 | [0507-perfect-number](https://github.com/ShashankNingannavar/Leetcode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/ShashankNingannavar/Leetcode/tree/master/0509-fibonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/ShashankNingannavar/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/ShashankNingannavar/Leetcode/tree/master/0231-power-of-two) |
+| [0326-power-of-three](https://github.com/ShashankNingannavar/Leetcode/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/ShashankNingannavar/Leetcode/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
