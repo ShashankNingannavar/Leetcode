@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/ShashankNingannavar/Leetcode/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/ShashankNingannavar/Leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/ShashankNingannavar/Leetcode/tree/master/0344-reverse-string) |
 | [1903-largest-odd-number-in-string](https://github.com/ShashankNingannavar/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 ## Dynamic Programming
@@ -80,4 +81,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1903-largest-odd-number-in-string](https://github.com/ShashankNingannavar/Leetcode/tree/master/1903-largest-odd-number-in-string) |
+## Hash Table
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/ShashankNingannavar/Leetcode/tree/master/0242-valid-anagram) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/ShashankNingannavar/Leetcode/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
